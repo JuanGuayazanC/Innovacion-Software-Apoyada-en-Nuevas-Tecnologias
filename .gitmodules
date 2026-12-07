@@ -1,0 +1,18 @@
+[submodule "Laboratorios/Microservicio-Huella-Carbono-SWNT"]
+	path = Laboratorios/Microservicio-Huella-Carbono-SWNT
+	url = https://github.com/JuanGuayazanC/Microservicio-Huella-Carbono-SWNT.git
+[submodule "Laboratorios/Optimizacion-SDLC-Predictive-Engine-SWNT"]
+	path = Laboratorios/Optimizacion-SDLC-Predictive-Engine-SWNT
+	url = https://github.com/JuanGuayazanC/Optimizacion-SDLC-Predictive-Engine-SWNT.git
+[submodule "Laboratorios/Primer-Vibe-EcoTrack-SWNT"]
+	path = Laboratorios/Primer-Vibe-EcoTrack-SWNT
+	url = https://github.com/JuanGuayazanC/Primer-Vibe-EcoTrack-SWNT.git
+[submodule "Laboratorios/Capstone-EcoTrack-AI-Vibe-Coding-SWNT"]
+	path = Laboratorios/Capstone-EcoTrack-AI-Vibe-Coding-SWNT
+	url = https://github.com/JuanGuayazanC/Capstone-EcoTrack-AI-Vibe-Coding-SWNT.git
+[submodule "Laboratorios/Estructura-Carpetas-EcoTech-SWNT"]
+	path = Laboratorios/Estructura-Carpetas-EcoTech-SWNT
+	url = https://github.com/JuanGuayazanC/Estructura-Carpetas-EcoTech-SWNT.git
+[submodule "Proyectos/Proyecto-Final-EcoFlow-SWNT"]
+	path = Proyectos/Proyecto-Final-EcoFlow-SWNT
+	url = https://github.com/JuanGuayazanC/Proyecto-Final-EcoFlow-SWNT.git

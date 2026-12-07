@@ -1,1 +1,53 @@
-# Innovaci-n-Software-Apoyada-en-Nuevas-Tecnolog-as
+# Innovación de Software Apoyada en Nuevas Tecnologías (SWNT)
+
+Agrupa los laboratorios y el proyecto final del curso (2026-II, Grupo 2).
+
+Cada submódulo es un repositorio independiente con su propio historial de commits y README. Para saber cómo aprovechar este repositorio, ver [Cómo usar este repositorio](#cómo-usar-este-repositorio).
+
+## Autor
+
+[JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
+Escuela Colombiana de Ingeniería Julio Garavito
+
+## Estructura del proyecto
+
+```
+Innovacion-Software-Apoyada-en-Nuevas-Tecnologias/
+├── Laboratorios/
+│   ├── Microservicio-Huella-Carbono-SWNT/
+│   ├── Optimizacion-SDLC-Predictive-Engine-SWNT/
+│   ├── Primer-Vibe-EcoTrack-SWNT/
+│   ├── Capstone-EcoTrack-AI-Vibe-Coding-SWNT/
+│   └── Estructura-Carpetas-EcoTech-SWNT/
+└── Proyectos/
+    └── Proyecto-Final-EcoFlow-SWNT/
+```
+
+## Temas del curso
+
+- IA generativa aplicada al desarrollo de software.
+- Ingeniería de prompts para el ciclo de desarrollo de software (TDD, SOLID, refactorización).
+- Vibe coding y prototipado con herramientas de IA (Cursor, Replit, Claude).
+- Desarrollo guiado por especificaciones (SDD) con React, TypeScript, Vite y Supabase.
+
+## Cosas a tener en cuenta
+
+- Cada submódulo es un repositorio independiente con su propio historial y README.
+- Los laboratorios y el proyecto final de este repositorio son los que hacen parte de las actividades obligatorias del curso.
+
+## Cómo usar este repositorio
+
+Este repositorio no contiene código directamente: es una colección de repositorios independientes (laboratorios y proyecto), organizados por carpetas. Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
+
+- **Para consultar una actividad puntual**: entra directamente a su carpeta en GitHub (o navega el submódulo) y revisa su propio README.
+- **Para tener todo el contenido en tu máquina**:
+
+```bash
+git clone --recurse-submodules https://github.com/JuanGuayazanC/Innovacion-Software-Apoyada-en-Nuevas-Tecnologias.git
+```
+
+Si ya clonaste el repositorio sin submódulos:
+
+```bash
+git submodule update --init --recursive
+```

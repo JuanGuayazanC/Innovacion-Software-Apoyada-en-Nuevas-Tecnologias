@@ -20,7 +20,19 @@ Innovacion-Software-Apoyada-en-Nuevas-Tecnologias/
 │   ├── Capstone-EcoTrack-AI-Vibe-Coding-SWNT/
 │   └── Estructura-Carpetas-EcoTech-SWNT/
 └── Proyectos/
-    └── Festa/
+    └── Festa/                                                 # Submódulos — organización Desparcha2-SWNT
+        ├── Festa-Arquitectura/
+        ├── festa-ai-service/
+        ├── festa-analytics-service/
+        ├── festa-user-service/
+        ├── festa-auth-service/
+        ├── festa-notification-service/
+        ├── festa-payment-service/
+        ├── festa-booking-service/
+        ├── festa-event-service/
+        ├── festa-mobile/
+        ├── festa-gateway/
+        └── festa-infra/
 ```
 
 ## Temas del curso

@@ -13,6 +13,36 @@
 [submodule "Laboratorios/Estructura-Carpetas-EcoTech-SWNT"]
 	path = Laboratorios/Estructura-Carpetas-EcoTech-SWNT
 	url = https://github.com/JuanGuayazanC/Estructura-Carpetas-EcoTech-SWNT.git
-[submodule "Proyectos/Festa"]
-	path = Proyectos/Festa
+[submodule "Proyectos/Festa/festa-ai-service"]
+	path = Proyectos/Festa/festa-ai-service
+	url = https://github.com/Desparcha2-SWNT/festa-ai-service.git
+[submodule "Proyectos/Festa/festa-analytics-service"]
+	path = Proyectos/Festa/festa-analytics-service
+	url = https://github.com/Desparcha2-SWNT/festa-analytics-service.git
+[submodule "Proyectos/Festa/festa-auth-service"]
+	path = Proyectos/Festa/festa-auth-service
+	url = https://github.com/Desparcha2-SWNT/festa-auth-service.git
+[submodule "Proyectos/Festa/festa-notification-service"]
+	path = Proyectos/Festa/festa-notification-service
+	url = https://github.com/Desparcha2-SWNT/festa-notification-service.git
+[submodule "Proyectos/Festa/festa-payment-service"]
+	path = Proyectos/Festa/festa-payment-service
+	url = https://github.com/Desparcha2-SWNT/festa-payment-service.git
+[submodule "Proyectos/Festa/festa-booking-service"]
+	path = Proyectos/Festa/festa-booking-service
+	url = https://github.com/Desparcha2-SWNT/festa-booking-service.git
+[submodule "Proyectos/Festa/festa-event-service"]
+	path = Proyectos/Festa/festa-event-service
+	url = https://github.com/Desparcha2-SWNT/festa-event-service.git
+[submodule "Proyectos/Festa/festa-mobile"]
+	path = Proyectos/Festa/festa-mobile
+	url = https://github.com/Desparcha2-SWNT/festa-mobile.git
+[submodule "Proyectos/Festa/festa-gateway"]
+	path = Proyectos/Festa/festa-gateway
+	url = https://github.com/Desparcha2-SWNT/festa-gateway.git
+[submodule "Proyectos/Festa/festa-infra"]
+	path = Proyectos/Festa/festa-infra
+	url = https://github.com/Desparcha2-SWNT/festa-infra.git
+[submodule "Proyectos/Festa/Festa-Arquitectura"]
+	path = Proyectos/Festa/Festa-Arquitectura
 	url = https://github.com/Desparcha2-SWNT/.github.git

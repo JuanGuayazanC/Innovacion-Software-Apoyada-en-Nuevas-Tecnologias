@@ -46,3 +46,6 @@
 [submodule "Proyectos/Festa/Festa-Arquitectura"]
 	path = Proyectos/Festa/Festa-Arquitectura
 	url = https://github.com/Desparcha2-SWNT/.github.git
+[submodule "Proyectos/Festa/festa-user-service"]
+	path = Proyectos/Festa/festa-user-service
+	url = https://github.com/Desparcha2-SWNT/festa-user-service.git

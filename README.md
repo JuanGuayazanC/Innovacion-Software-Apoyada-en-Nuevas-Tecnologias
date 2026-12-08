@@ -48,6 +48,15 @@ Innovacion-Software-Apoyada-en-Nuevas-Tecnologias/
 - Cada submódulo es un repositorio independiente con su propio historial y README.
 - Los laboratorios y el proyecto final de este repositorio son los que hacen parte de las actividades obligatorias del curso.
 
+## Herramientas
+
+- **Cursor, Replit y Claude** — vibe coding y prototipado con IA.
+- **TypeScript, JavaScript, React y Vite** — aplicaciones web de los laboratorios y de EcoFlow.
+- **Next.js y Supabase** — MVP EcoTrack y backend de EcoFlow.
+- **Express, Jest y Vitest** — servicios y pruebas de los laboratorios.
+- **Flutter, Java, RabbitMQ, PostgreSQL/PostGIS, MongoDB y Redis** — plataforma de microservicios Festa.
+- **Prometheus, Grafana, Terraform y Azure** — observabilidad e infraestructura de Festa.
+
 ## Cómo usar este repositorio
 
 Este repositorio no contiene código directamente: es una colección de repositorios independientes (laboratorios y proyecto), organizados por carpetas. Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.

@@ -13,6 +13,6 @@
 [submodule "Laboratorios/Estructura-Carpetas-EcoTech-SWNT"]
 	path = Laboratorios/Estructura-Carpetas-EcoTech-SWNT
 	url = https://github.com/JuanGuayazanC/Estructura-Carpetas-EcoTech-SWNT.git
-[submodule "Proyectos/Proyecto-Final-EcoFlow-SWNT"]
-	path = Proyectos/Proyecto-Final-EcoFlow-SWNT
-	url = https://github.com/JuanGuayazanC/Proyecto-Final-EcoFlow-SWNT.git
+[submodule "Proyectos/Festa"]
+	path = Proyectos/Festa
+	url = https://github.com/Desparcha2-SWNT/.github.git

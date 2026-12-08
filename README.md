@@ -20,7 +20,7 @@ Innovacion-Software-Apoyada-en-Nuevas-Tecnologias/
 │   ├── Capstone-EcoTrack-AI-Vibe-Coding-SWNT/
 │   └── Estructura-Carpetas-EcoTech-SWNT/
 └── Proyectos/
-    └── Proyecto-Final-EcoFlow-SWNT/
+    └── Festa/
 ```
 
 ## Temas del curso
@@ -29,6 +29,7 @@ Innovacion-Software-Apoyada-en-Nuevas-Tecnologias/
 - Ingeniería de prompts para el ciclo de desarrollo de software (TDD, SOLID, refactorización).
 - Vibe coding y prototipado con herramientas de IA (Cursor, Replit, Claude).
 - Desarrollo guiado por especificaciones (SDD) con React, TypeScript, Vite y Supabase.
+- Arquitectura de microservicios con IA, pagos y despliegue en la nube (proyecto Festa).
 
 ## Cosas a tener en cuenta
 

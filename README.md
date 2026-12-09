@@ -48,6 +48,11 @@ Innovacion-Software-Apoyada-en-Nuevas-Tecnologias/
 - Cada submódulo es un repositorio independiente con su propio historial y README.
 - Los laboratorios y el proyecto final de este repositorio son los que hacen parte de las actividades obligatorias del curso.
 
+## Profesores
+
+- Diego Alejandro Jara Arango
+- Rodrigo Humberto Gualtero Martínez
+
 ## Herramientas
 
 - **Cursor, Replit y Claude** — vibe coding y prototipado con IA.

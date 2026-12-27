@@ -49,3 +49,11 @@
 [submodule "Proyectos/Festa/festa-user-service"]
 	path = Proyectos/Festa/festa-user-service
 	url = https://github.com/Desparcha2-SWNT/festa-user-service.git
+[submodule "Laboratorios/Spec-to-Code-EcoTrack-Dashboard-SWNT"]
+	path = Laboratorios/Spec-to-Code-EcoTrack-Dashboard-SWNT
+	url = https://github.com/JuanGuayazanC/Spec-to-Code-EcoTrack-Dashboard-SWNT.git
+	branch = main
+[submodule "Laboratorios/Proyecto-Final-EcoFlow-SWNT"]
+	path = Laboratorios/Proyecto-Final-EcoFlow-SWNT
+	url = https://github.com/JuanGuayazanC/Proyecto-Final-EcoFlow-SWNT.git
+	branch = main

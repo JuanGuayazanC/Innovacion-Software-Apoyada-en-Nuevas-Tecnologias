@@ -1,13 +1,17 @@
 # Innovación de Software Apoyada en Nuevas Tecnologías (SWNT)
 
-Agrupa los laboratorios y el proyecto final del curso (2026-II, Grupo 2).
+Agrupa los laboratorios de desarrollo asistido por IA y el proyecto Festa.
 
 Cada submódulo es un repositorio independiente con su propio historial de commits y README. Para saber cómo aprovechar este repositorio, ver [Cómo usar este repositorio](#cómo-usar-este-repositorio).
 
-## Autor
+## Sobre la materia
 
-[JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
-Escuela Colombiana de Ingeniería Julio Garavito
+**Innovación de Software Apoyada en Nuevas Tecnologías (SWNT)**  
+Decanatura de Ingeniería de Sistemas (ISIS) → Centro de Estudios en Ingeniería de Software y Ciencias de la Computación  
+Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
+
+**Profesores:** DIEGO ALEJANDRO JARA ARANGO y RODRIGO HUMBERTO GUALTERO MARTÍNEZ  
+**Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
 
 ## Estructura del proyecto
 
@@ -18,7 +22,9 @@ Innovacion-Software-Apoyada-en-Nuevas-Tecnologias/
 │   ├── Optimizacion-SDLC-Predictive-Engine-SWNT/
 │   ├── Primer-Vibe-EcoTrack-SWNT/
 │   ├── Capstone-EcoTrack-AI-Vibe-Coding-SWNT/
-│   └── Estructura-Carpetas-EcoTech-SWNT/
+│   ├── Estructura-Carpetas-EcoTech-SWNT/
+│   ├── Spec-to-Code-EcoTrack-Dashboard-SWNT/
+│   └── Proyecto-Final-EcoFlow-SWNT/
 └── Proyectos/
     └── Festa/                                                 # Submódulos — organización Desparcha2-SWNT
         ├── Festa-Arquitectura/
@@ -46,12 +52,8 @@ Innovacion-Software-Apoyada-en-Nuevas-Tecnologias/
 ## Cosas a tener en cuenta
 
 - Cada submódulo es un repositorio independiente con su propio historial y README.
-- Los laboratorios y el proyecto final de este repositorio son los que hacen parte de las actividades obligatorias del curso.
+- Los laboratorios corresponden al grupo SWNT-201 LAB de 2026-2. El proyecto Festa conserva sus repositorios en su organización.
 
-## Profesores
-
-- Diego Alejandro Jara Arango
-- Rodrigo Humberto Gualtero Martínez
 
 ## Herramientas
 

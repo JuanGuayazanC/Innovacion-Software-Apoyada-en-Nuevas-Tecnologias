@@ -13,6 +13,13 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
 **Profesores:** DIEGO ALEJANDRO JARA ARANGO y RODRIGO HUMBERTO GUALTERO MARTÍNEZ  
 **Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
 
+## Información académica
+
+**Unidad académica:** Decanatura de Ingeniería de Sistemas (ISIS)  
+**Centro de estudios:** Ingeniería de Software y Ciencias de la Computación  
+**Programa:** Ingeniería de Sistemas  
+**Universidad:** Escuela Colombiana de Ingeniería Julio Garavito  
+
 ## Estructura del proyecto
 
 ```
